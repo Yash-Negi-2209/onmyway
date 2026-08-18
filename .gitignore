@@ -45,3 +45,11 @@ nb-configuration.xml
 .certs/
 hs_err_pid*.log
 replay_pid*.log
+
+#frontend
+frontend/node_modules/
+target/
+.idea/
+*.iml
+hs_err_pid*.log
+replay_pid*.log
